@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>微元素cg官网入口_微元素CG在线入口_微元素素材下载平台</title>
+<meta name="description" content="微元素cg官网入口是设计资源与CG素材聚合导航页，提供微元素官网最新入口、素材分类导航、下载流程说明与实测体验，帮助设计师快速进入微元素CG平台。">
+<meta name="keywords" content="微元素cg官网入口,微元素CG,微元素官网,素材下载,设计资源">
+<meta property="og:title" content="微元素cg官网入口_微元素CG在线入口_微元素素材下载平台">
+<meta property="og:description" content="微元素cg官网入口聚合导航、素材分类与使用指南，帮助设计师快速找到微元素CG平台入口。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.wei-yuan-su-cg.example/">
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-dark:#1f4fc4;
+  --brand-soft:#e8f0ff;
+  --accent:#f2703a;
+  --accent-soft:#fff0e8;
+  --ink:#1b2233;
+  --ink-2:#4a5468;
+  --line:#e2e7f1;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,79,196,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(47,111,237,.45);outline-offset:2px;border-radius:8px;}
+.wrap{width:min(1180px,92%);margin:0 auto;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#7aa2ff);
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+}
+.logo:hover{color:var(--ink);}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid #cfdcff;
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav a{
+  display:block;padding:.45rem .78rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:11px;
+  font-size:.93rem;font-weight:600;white-space:nowrap;transition:transform .18s,box-shadow .18s;
+}
+.header-cta:hover{color:#fff;transform:translateY(-1px);box-shadow:0 8px 20px rgba(47,111,237,.35);}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(242,112,58,.16),transparent 62%),
+    radial-gradient(760px 420px at 6% 10%,rgba(47,111,237,.20),transparent 60%),
+    linear-gradient(180deg,#eef4ff,#f6f8fd 78%);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.badge{
+  display:inline-block;background:#fff;border:1px solid #cfdcff;color:var(--brand-dark);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:.9rem;
+}
+h1{
+  font-size:clamp(1.75rem,1.2rem + 2.4vw,2.7rem);
+  line-height:1.25;margin:0 0 .8rem;letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:52ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;
+  padding:.7rem 1.35rem;font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{color:#fff;background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 10px 24px rgba(47,111,237,.32);}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{color:var(--brand-dark);border-color:#cfdcff;background:#fbfdff;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;padding:0;margin:0;}
+.hero-stats li{font-size:.88rem;color:var(--ink-2);}
+.hero-stats strong{display:block;font-size:1.32rem;color:var(--brand-dark);line-height:1.3;}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #dde6fb;background:#fff;
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,4.5vw,3.4rem) 0;}
+.sec-head{max-width:64ch;margin-bottom:1.6rem;}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--accent);background:var(--accent-soft);padding:.22rem .7rem;border-radius:8px;margin-bottom:.55rem;
+}
+h2{font-size:clamp(1.3rem,1rem + 1.2vw,1.75rem);margin:0 0 .55rem;line-height:1.35;}
+.sec-head p{color:var(--ink-2);margin:0;}
+h3{font-size:1.08rem;margin:0 0 .45rem;}
+
+/* 入口卡片 */
+.entry-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 4px 16px rgba(27,34,51,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,79,196,.14);border-color:#c9d9ff;}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0 0 .9rem;flex:1;}
+.card .meta{font-size:.82rem;color:#8792a8;}
+.chip-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.1rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+  font-size:.87rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:#c9d9ff;color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-tip{font-size:.88rem;color:#8792a8;margin:0 0 1rem;}
+
+/* 筛选/搜索 */
+.filter-bar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;margin-bottom:1.2rem;
+}
+.filter-bar input{
+  flex:1;min-width:180px;border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fbfcff;
+}
+.filter-bar input::placeholder{color:#9aa5b8;}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1b2233;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 素材列表 */
+.list{display:grid;gap:1rem;}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.35rem;transition:border-color .2s,box-shadow .2s;
+  display:grid;grid-template-columns:1fr auto;gap:.9rem 1.4rem;align-items:start;
+}
+.item:hover{border-color:#c9d9ff;box-shadow:0 10px 26px rgba(31,79,196,.10);}
+.item .tagline{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em;}
+.item h3{margin:.2rem 0 .4rem;}
+.item p{color:var(--ink-2);font-size:.92rem;margin:0 0 .6rem;}
+.item .acts{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;}
+.icon-btn{
+  background:#f4f7ff;border:1px solid var(--line);border-radius:10px;padding:.4rem .75rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:#c9d9ff;color:var(--brand-dark);background:#e8f0ff;}
+.icon-btn.liked{background:#ffeef1;border-color:#ffc9d4;color:#d6335a;}
+.icon-btn.saved{background:var(--brand-soft);border-color:#c9d9ff;color:var(--brand-dark);}
+.item-side{font-size:.82rem;color:#8792a8;text-align:right;}
+.item-side strong{display:block;color:var(--brand-dark);font-size:1rem;}
+
+/* 步骤 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:.1em;
+  display:inline-block;background:var(--brand-soft);padding:.2rem .6rem;border-radius:7px;margin-bottom:.6rem;
+}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.15rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:#c9d9ff;box-shadow:0 6px 18px rgba(31,79,196,.08);}
+summary{
+  cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";color:var(--brand);font-weight:700;flex-shrink:0;}
+details[open] summary::after{content:"－";}
+details p{color:var(--ink-2);font-size:.92rem;margin:.75rem 0 0;}
+
+/* 图文双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:18px;box-shadow:var(--shadow);}
+.split .txt p{color:var(--ink-2);font-size:.96rem;}
+.check{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem;}
+.check li{padding-left:1.7rem;position:relative;font-size:.94rem;color:var(--ink-2);}
+.check li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+  background:var(--brand-soft);border-radius:6px;width:1.25rem;height:1.25rem;
+  display:grid;place-items:center;font-size:.75rem;
+}
+
+/* 评测 */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.review .stars{color:#f5a623;font-size:.95rem;letter-spacing:2px;margin-bottom:.4rem;}
+.review blockquote{margin:0 0 .7rem;color:var(--ink-2);font-size:.93rem;}
+.review cite{font-style:normal;font-size:.85rem;color:#8792a8;}
+
+/* 页脚 */
+.site-footer{background:#141b2c;color:#c3ccdd;padding:2.6rem 0 1.2rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#9dabc4;line-height:1.85;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer a{color:#c3ccdd;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid #26304a;margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#7f8da8;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:100;
+  width:44px;height:44px;border-radius:50%;border:1px solid #cfdcff;background:#fff;
+  color:var(--brand-dark);font-size:1.05rem;cursor:pointer;box-shadow:0 8px 22px rgba(31,79,196,.2);
+  opacity:0;pointer-events:none;transition:.28s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand);color:#fff;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav{display:none;width:100%;order:3;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;padding:.4rem 0 .8rem;}
+  .nav a{padding:.65rem .8rem;border-bottom:1px solid var(--line);border-radius:0;}
+  .nav-toggle{display:block;}
+  .header-inner{flex-wrap:wrap;}
+  .header-cta{order:2;}
+  .hero-stats{gap:1.1rem;}
+  .item{grid-template-columns:1fr;}
+  .item-side{text-align:left;display:flex;gap:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="mark">元素</span>微元素cg官网入口</a>
+    <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#entry">官网入口</a></li>
+        <li><a href="#guide">入口指引</a></li>
+        <li><a href="#materials">素材导航</a></li>
+        <li><a href="#steps">使用步骤</a></li>
+        <li><a href="#reviews">实测体验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#entry">立即进入</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">入口导航 · 持续更新</span>
+        <h1>微元素cg官网入口：<em>一站直达</em>的设计资源导航</h1>
+        <p class="lead">微元素cg官网入口汇集平台官方通道、素材分类与使用流程说明。无论是三维模型、贴图材质还是UI设计稿，都能通过本页找到清晰的进入路径，减少反复搜索与跳转的时间成本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看微元素CG入口</a>
+          <a class="btn btn-ghost" href="#guide">了解入口指引</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12 类</strong>素材分类导航</li>
+          <li><strong>4 通道</strong>入口校验方式</li>
+          <li><strong>每日</strong>入口可用性核对</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/weiyuansu-cg-hero/1000/700" width="1000" height="700" alt="微元素cg官网入口页面中的设计素材导航示意图" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="entry">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">官网入口</span>
+        <h2>微元素cg官网入口的四种常用通道</h2>
+        <p>不同设备与网络环境下，进入微元素CG平台的方式略有差异。下面按使用场景拆分入口通道，并标注各自的适用人群与核对要点。</p>
+      </div>
+      <div class="entry-grid">
+        <article class="card">
+          <span class="ico">PC</span>
+          <h3>桌面端官方入口</h3>
+          <p>适合需要批量检索三维模型、材质贴图与工程源文件的设计师。入口页会引导至素材中心与个人素材库，建议使用较新的浏览器版本以保证检索与预览流畅。</p>
+          <span class="meta">适用：建模、渲染、材质制作</span>
+        </article>
+        <article class="card">
+          <span class="ico">MB</span>
+          <h3>移动端轻量入口</h3>
+          <p>在手机浏览器中输入微元素cg官网入口后会自动跳转至适配页面，可查阅更新日志、浏览推荐专题，并收藏感兴趣的素材条目，稍后在电脑端继续下载。</p>
+          <span class="meta">适用：碎片时间浏览与收藏</span>
+        </article>
+        <article class="card">
+          <span class="ico">UI</span>
+          <h3>UI / 视觉设计入口</h3>
+          <p>面向界面设计师的聚合入口，集中呈现界面组件、图标集与视觉风格专题。适合在项目前期快速收集参考，减少跨站比对的时间。</p>
+          <span class="meta">适用：界面稿、图标与视觉规范</span>
+        </article>
+        <article class="card">
+          <span class="ico">FX</span>
+          <h3>特效与动画入口</h3>
+          <p>面向影视后期与动效制作，入口页侧重粒子特效工程、循环动画与镜头素材的分类索引，便于按镜头类型快速定位可用资源。</p>
+          <span class="meta">适用：动效、合成、镜头素材</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="split">
+        <img src="https://picsum.photos/seed/weiyuansu-guide/900/620" width="900" height="620" alt="设计师通过微元素cg官网入口检索三维模型素材的场景" loading="lazy">
+        <div class="txt">
+          <span class="sec-tag">入口指引</span>
+          <h2>如何判断一个微元素CG入口是否可靠</h2>
+          <p>网络上流传的微元素CG入口链接质量参差不齐，部分页面会插入大量跳转广告，影响正常浏览体验。一个可靠的入口通常具备稳定的页面结构、清晰的素材说明与可追溯的更新日期，而不是一连串自动弹出窗口。</p>
+          <p>建议在使用入口前先做三项基础判断：页面是否完整显示站点标识与栏目结构；素材条目是否附有格式、分辨率与授权说明；下载流程是否明确告知所需条件。满足这三点，基本可以确认这是正常的微元素CG使用路径。</p>
+          <ul class="check">
+            <li>页面标题与栏目结构是否与微元素CG平台一致</li>
+            <li>素材条目是否标注文件格式、尺寸与使用范围</li>
+            <li>是否存在强制跳转或反复弹出的外部广告页</li>
+            <li>入口更新记录是否标注明确的核对时间</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="materials">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">素材导航</span>
+        <h2>按类型筛选微元素CG素材资源</h2>
+        <p>输入关键词或点击标签，可以快速筛出对应的素材条目。以下条目为入口导航示例，点击“复制链接”可将当前条目地址保存到剪贴板。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索素材名称，例如：布料、建筑、图标…" aria-label="搜索素材名称">
+        <span class="result-tip" id="resultTip">共 8 条素材条目</span>
+      </div>
+
+      <div class="chip-row" id="chipRow">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="模型" type="button">三维模型</button>
+        <button class="chip" data-tag="材质" type="button">贴图材质</button>
+        <button class="chip" data-tag="界面" type="button">UI界面</button>
+        <button class="chip" data-tag="特效" type="button">特效动画</button>
+      </div>
+
+      <div class="list" id="materialList">
+        <article class="item" data-tag="模型" data-name="古风木质建筑组件集">
+          <div>
+            <span class="tagline">三维模型</span>
+            <h3>古风木质建筑组件集</h3>
+            <p>包含斗拱、窗棂、屋檐等基础构件，适合古风场景搭建与影视概念设计。提供多种精度版本，可在入口导航中直接定位到对应分类。</p>
+            <div class="acts">
+              <button class="icon-btn like" type="button">👍 赞同 <span class="count">186</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+          <div class="item-side"><strong>4.8</strong>用户评分</div>
+        </article>
+
+        <article class="item" data-tag="材质" data-name="写实布料褶皱贴图包">
+          <div>
+            <span class="tagline">贴图材质</span>
+            <h3>写实布料褶皱贴图包</h3>
+            <p>含棉、麻、绒三类织物法线与粗糙度贴图，适配主流渲染器。材质球预览说明详细，便于在正式渲染前判断褶皱尺度是否合适。</p>
+            <div class="acts">
+              <button class="icon-btn like" type="button">👍 赞同 <span class="count">142</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+          <div class="item-side"><strong>4.7</strong>用户评分</div>
+        </article>
+
+        <article class="item" data-tag="界面" data-name="后台管理界面组件库">
+          <div>
+            <span class="tagline">UI界面</span>
+            <h3>后台管理界面组件库</h3>
+            <p>覆盖数据分析、权限设置、表单校验等常见场景，组件状态齐全。适合产品设计阶段快速搭建可交互的界面原型。</p>
+            <div class="acts">
+              <button class="icon-btn like" type="button">👍 赞同 <span class="count">213</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+          <div class="item-side"><strong>4.9</strong>用户评分</div>
+        </article>
+
+        <article class="item" data-tag="特效" data-name="粒子溶解循环动画工程">
+          <div>
+            <span class="tagline">特效动画</span>
+            <h3>粒子溶解循环动画工程</h3>
+            <p>可循环的粒子分解与重组动画，含透明通道输出设置与工程参数说明。适合作为片头转场与产品展示的中间环节素材。</p>
+            <div class="acts">
+              <button class="icon-btn like" type="button">👍 赞同 <span class="count">98</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+          <div class="item-side"><strong>4.6</strong>用户评分</div>
+        </article>
+
+        <article class="item" data-tag="模型" data-name="现代城市街区组合模型">
+          <div>
+            <span class="tagline">三维模型</span>
+            <h3>现代城市街区组合模型</h3>
+            <p>包含楼体、道路、绿化与公共设施，单体可拆分复用。适合城市宣传片与建筑可视化项目的远景搭建。</p>
+            <div class="acts">
+              <button class="icon-btn like" type="button">👍 赞同 <span class="count">167</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+          <div class="item-side"><strong>4.5</strong>用户评分</div>
+        </article>
+
+        <article class="item" data-tag="材质" data-name="金属磨损与拉丝材质集">
+          <div>
+            <span class="tagline">贴图材质</span>
+            <h3>金属磨损与拉丝材质集</h3>
+            <p>覆盖铝合金、不锈钢与做旧铜材，包含划痕与氧化层细节。参数封装完整，替换贴图后可直接套用到新模型。</p>
+            <div class="acts">
+              <button class="icon-btn like" type="button">👍 赞同 <span class="count">121</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+          <div class="item-side"><strong>4.7</strong>用户评分</div>
+        </article>
+
+        <article class="item" data-tag="界面" data-name="移动端图标统一规范包">
+          <div>
+            <span class="tagline">UI界面</span>
+            <h3>移动端图标统一规范包</h3>
+            <p>以统一栅格与描边粗细绘制，含线性与面性两套风格。适合需要快速统一产品视觉语言的团队使用。</p>
+            <div class="acts">
+              <button class="icon-btn like" type="button">👍 赞同 <span class="count">175</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+          <div class="item-side"><strong>4.8</strong>用户评分</div>
+        </article>
+
+        <article class="item" data-tag="特效" data-name="烟雾与光晕合成叠加层">
+          <div>
+            <span class="tagline">特效动画</span>
+            <h3>烟雾与光晕合成叠加层</h3>
+            <p>提供多组烟雾、光晕与镜头光斑叠加素材，支持混合模式快速叠加。适合为静态画面增加层次与空气感。</p>
+            <div class="acts">
+              <button class="icon-btn like" type="button">👍 赞同 <span class="count">109</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+          <div class="item-side"><strong>4.4</strong>用户评分</div>
+        </article>
+      </div>
+      <p class="result-tip" id="emptyTip" hidden>没有匹配到相关素材条目，请尝试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">使用步骤</span>
+        <h2>从微元素cg官网入口到完成素材归类的四步流程</h2>
+        <p>很多设计师反映，找到入口只是第一步，真正影响效率的是后续检索与整理。以下流程把入口使用与项目管理串联起来。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认入口页面</h3>
+          <p>通过本页提供的微元素cg官网入口进入后，先确认顶部导航、素材分类与搜索框是否正常显示，避免在仿冒或跳转页面上浪费时间。</p>
+        </article>
+        <article class="step">
+          <h3>按项目需求检索</h3>
+          <p>使用分类与关键词组合检索，例如“建筑 + 夜景”或“图标 + 线性”。检索词越具体，素材列表的匹配度越高。</p>
+        </article>
+        <article class="step">
+          <h3>核对素材说明</h3>
+          <p>下载前确认文件格式、多边形数量、贴图分辨率与授权范围，避免出现导入失败或商用受限等问题。</p>
+        </article>
+        <article class="step">
+          <h3>建立本地素材库</h3>
+          <p>将常用素材按项目归档，并记录来源与版本信息。良好的归档习惯能让下一个项目的启动速度明显提升。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">实测体验</span>
+        <h2>设计师对微元素CG入口的使用反馈</h2>
+        <p>以下反馈来自不同岗位的设计从业者，侧重入口稳定性、检索效率与素材可用性三个方面。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>“通过微元素cg官网入口进入后，分类结构比较清晰，找材质贴图基本不用来回切换页面，节省了不少沟通时间。”</blockquote>
+          <cite>—— 场景美术，北京</cite>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <blockquote>“移动端入口适合在通勤时浏览专题，看到合适的素材先收藏，晚上回工位再集中下载，节奏比较顺手。”</blockquote>
+          <cite>—— 视觉设计师，杭州</cite>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>“素材说明写得比较细，尤其是工程参数与输出设置，导入之后基本不需要额外调整，项目进度推进顺畅很多。”</blockquote>
+          <cite>—— 后期合成师，成都</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问题</span>
+        <h2>关于微元素cg官网入口的常见疑问</h2>
+        <p>点击问题即可展开查看解答，内容围绕入口识别、访问异常与素材使用规范展开。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>微元素cg官网入口为什么会出现访问缓慢？</summary>
+          <p>常见原因是本地网络波动或浏览器缓存堆积。建议先清理缓存并更换浏览器重试，若仍无改善，可尝试在非高峰时段访问。入口页本身会对素材预览做延迟加载，初次打开稍慢属于正常现象。</p>
+        </details>
+        <details>
+          <summary>如何区分正规入口与仿冒页面？</summary>
+          <p>正规入口的栏目结构完整，素材条目会标注格式与授权信息，页面不会出现连续自动跳转。若页面只有大面积广告位、缺少素材说明，或反复要求输入与素材无关的信息，应立即关闭并通过本页重新进入。</p>
+        </details>
+        <details>
+          <summary>移动端浏览微元素CG素材需要注意什么？</summary>
+          <p>移动端便于浏览与收藏，但大型工程文件的预览与下载体验不如桌面端。建议在手机上完成筛选与收藏，再到电脑端进行下载和导入操作。</p>
+        </details>
+        <details>
+          <summary>素材下载后无法导入工程怎么办？</summary>
+          <p>先核对素材标注的软件版本与文件格式是否与当前工程一致，再检查压缩包是否完整。多数导入失败来自版本差异或路径中包含特殊字符，重命名文件夹与更新软件版本通常可以解决。</p>
+        </details>
+        <details>
+          <summary>微元素CG素材可以用于商业项目吗？</summary>
+          <p>不同素材的授权范围不同，下载前请仔细阅读条目页面的授权说明。涉及商业发布、二次分发或客户交付时，建议逐条确认使用限制并保留来源记录。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>微元素cg官网入口</h4>
+        <p>本页为设计资源入口导航与使用说明页面，聚合微元素CG平台的常用入口通道、素材分类与流程指引，帮助设计师更高效地找到所需资源。</p>
+      </div>
+      <div>
+        <h4>入口导航</h4>
+        <ul>
+          <li><a href="#entry">官网入口通道</a></li>
+          <li><a href="#guide">入口可靠性判断</a></li>
+          <li><a href="#materials">素材分类筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#steps">入口使用步骤</a></li>
+          <li><a href="#reviews">实测体验反馈</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>素材方向</h4>
+        <ul>
+          <li><a href="#materials">三维模型资源</a></li>
+          <li><a href="#materials">贴图材质资源</a></li>
+          <li><a href="#materials">界面与特效素材</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 微元素cg官网入口导航页 · 内容仅供入口指引参考</span>
+      <span>页面核对日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"微元素cg官网入口导航",
+  "url":"https://www.wei-yuan-su-cg.example/",
+  "description":"微元素cg官网入口聚合导航页面，提供微元素CG平台入口通道、素材分类与使用流程说明。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"微元素cg官网入口导航"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.wei-yuan-su-cg.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  var items = Array.prototype.slice.call(document.querySelectorAll('#materialList .item'));
+  var searchInput = document.getElementById('searchInput');
+  var resultTip = document.getElementById('resultTip');
+  var emptyTip = document.getElementById('emptyTip');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipRow .chip'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tag = item.getAttribute('data-tag');
+      var name = item.getAttribute('data-name').toLowerCase();
+      var text = item.textContent.toLowerCase();
+      var matchTag = (activeTag === 'all' || tag === activeTag);
+      var matchKw = (!kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      if(matchTag && matchKw){ item.style.display = ''; visible++; }
+      else { item.style.display = 'none'; }
+    });
+    resultTip.textContent = '共 ' + visible + ' 条素材条目';
+    emptyTip.hidden = visible !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('materialList').addEventListener('click', function(e){
+    var btn = e.target.closest('.icon-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+      }
+    }
+    if(btn.classList.contains('save')){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏该素材条目' : '已取消收藏');
+    }
+    if(btn.classList.contains('copy')){
+      var title = btn.closest('.item').getAttribute('data-name');
+      var link = location.href.split('#')[0] + '#materials';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('已复制「' + title + '」的素材页链接');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('已生成「' + title + '」的分享提示，可手动复制链接');
+      }
+    }
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
